@@ -1,0 +1,4 @@
+# thresholds / hyperparameters
+Z_SCORE_THRESHOLD = 3.0
+ISO_CONTAMINATION = 0.01
+HISTORY_MAX_LEN = 500
